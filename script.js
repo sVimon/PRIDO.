@@ -82,7 +82,7 @@ closeModalBtn.addEventListener('click', () => {
 
 // دالة نسخ كود البرومو
 copyBtn.addEventListener('click', () => {
-    const promoText = "PRIDO";
+    const promoText = "3PRIDO";
     navigator.clipboard.writeText(promoText).then(() => {
         // تأثير النسخ
         copyBtn.innerText = "تم النسخ ✔";
